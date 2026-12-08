@@ -28,7 +28,7 @@ jobs:
           npx vite build --base=/WebsiteFinalLektur/
 
       - name: Upload hasil build
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v4
         with:
           path: ./dist
 
